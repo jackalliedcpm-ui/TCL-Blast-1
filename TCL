@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" style="margin:0; padding:0;">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TCL Electrical & Lighting | Exterior Lighting</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #050608;
+      }
+      table {
+        border-spacing: 0;
+        border-collapse: collapse;
+      }
+      img {
+        border: 0;
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+      .wrapper {
+        width: 100%;
+        table-layout: fixed;
+        background-color: #050608;
+        padding: 24px 0;
+      }
+      .main {
+        width: 100%;
+        max-width: 640px;
+        margin: 0 auto;
+        background-color: #ffffff;
+        font-family: Arial, sans-serif;
+        color: #222222;
+        border-radius: 10px;
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+        overflow: hidden;
+      }
+      .content {
+        padding: 22px 26px;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: #ffce00;
+      }
+      .h1 {
+        font-size: 24px;
+        line-height: 1.3;
+        font-weight: 700;
+        color: #ffffff;
+      }
+      .h2 {
+        font-size: 18px;
+        line-height: 1.4;
+        font-weight: 700;
+        color: #111111;
+      }
+      .p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: #444444;
+      }
+      .pill {
+        font-size: 11px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: #ffce00;
+      }
+
+      /* BUTTON: grow + glow */
+      .cta-btn {
+        display: inline-block;
+        padding: 12px 28px;
+        background-color: #ffce00;
+        color: #111111 !important;
+        font-weight: 700;
+        font-size: 14px;
+        font-family: Arial, sans-serif;
+        text-decoration: none;
+        border-radius: 999px;
+        box-shadow: 0 0 0 rgba(255, 206, 0, 0); /* default no glow */
+        transition:
+          transform 0.18s ease-out,
+          box-shadow 0.18s ease-out,
+          background-color 0.18s ease-out;
+      }
+      .cta-btn:hover {
+        background-color: #ffd633;
+        box-shadow: 0 0 14px rgba(255, 206, 0, 0.75);
+        transform: scale(1.05);
+      }
+
+      .sub-cta {
+        font-size: 12px;
+        color: #d7d7d7;
+      }
+      .label {
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: #888888;
+      }
+      .badge {
+        display: inline-block;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background-color: #111111;
+        color: #ffce00;
+      }
+      .stat-number {
+        font-size: 18px;
+        font-weight: 700;
+        color: #111111;
+      }
+      .stat-copy {
+        font-size: 12px;
+        color: #555555;
+      }
+      .footer {
+        font-size: 11px;
+        color: #bfbfbf;
+        padding: 16px 26px 22px 26px;
+        background-color: #050608;
+      }
+      .footer a {
+        color: #ffce00;
+        text-decoration: none;
+      }
+      @media screen and (max-width: 600px) {
+        .content {
+          padding: 18px 18px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <center class="wrapper">
+      <table class="main" role="presentation" cellpadding="0" cellspacing="0">
+        <!-- Header -->
+        <tr>
+          <td style="background-color:#ffffff; padding:16px 26px 12px 26px;">
+            <table width="100%" role="presentation">
+              <tr>
+                <td align="left" valign="middle">
+                  <img src="https://files.constantcontact.com/6727c3a5601/12a3ff35-73dd-492e-832d-a86ffb6abcd2.png" alt="TCL Electrical & Lighting" style="max-width:180px; height:auto;" />
+                </td>
+                <td align="right" valign="middle" style="font-family:Arial, sans-serif; font-size:23px; color:#ffb800; line-height:1.5;">
+                  Exterior Lighting<br />
+                  Maintenance • Repair • Installation
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Hero band -->
+        <tr>
+          <td style="background: radial-gradient(circle at top left,#ffce00 0%,#111111 55%,#050608 100%); padding:26px 26px 24px 26px;">
+            <table width="100%" role="presentation">
+              <tr>
+                <td valign="top" style="width:60%; padding-right:12px;">
+                  <div class="eyebrow">Commercial exterior lighting</div>
+                  <div class="h1" style="margin-top:8px; margin-bottom:12px;">
+                    Make your lots look safe and open at night
+                  </div>
+                  <p style="font-size:14px; line-height:1.5; color:#e3e3e3; margin:0 0 14px 0;">
+                    We walk your site after dark, flag outages, and map a plan for clean bright lighting that
+                    tenants and visitors actually notice.
+                  </p>
+                  <a href="https://tclelectric.com/contact/" class="cta-btn">
+                    Schedule a night walkthrough
+                  </a>
+                  <div class="sub-cta" style="margin-top:8px;">
+                    One visit. Photos, notes, and clear options for repair or LED upgrade.
+                  </div>
+                </td>
+                <td valign="top" style="width:40%;">
+                  <table width="100%" role="presentation">
+                    <tr>
+                      <td style="text-align:center; padding:10px;">
+                        <div style="border-radius:999px; border:1px solid #ffce00; padding:8px 14px; display:inline-block; margin-bottom:10px;">
+                          <span class="pill">Parking lots and building fronts</span>
+                        </div>
+                        <p style="font-size:12px; color:#f5f5f5; line-height:1.6; margin:0;">
+                          LED conversions<br />
+                          Pole and head repair<br />
+                          Night patrol programs<br />
+                          Controls and sensors
+                        </p>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Pain and value -->
+        <tr>
+          <td class="content" style="background-color:#ffffff;">
+            <span class="badge">Dark areas create noise and risk</span>
+            <div class="h2" style="margin-top:10px; margin-bottom:8px;">
+              You hear about lighting when it fails
+            </div>
+            <p class="p" style="margin-top:0; margin-bottom:8px;">
+              Outages lead to complaints, safety concerns, and random spend. Every site becomes its own small project.
+            </p>
+            <p class="p" style="margin-top:0; margin-bottom:0;">
+              We turn exterior lighting into a simple plan for your portfolio so you know what is out, what it costs,
+              and how to improve it.
+            </p>
+          </td>
+        </tr>
+
+        <!-- Three column services -->
+        <tr>
+          <td class="content" style="background-color:#ffffff;">
+            <div class="label" style="margin-bottom:6px;">Where we help</div>
+            <table width="100%" role="presentation">
+              <tr>
+                <td valign="top" style="width:33%; padding-right:10px; font-size:13px; line-height:1.5;">
+                  <strong>Install</strong><br />
+                  LED upgrades<br />
+                  New layouts for lots<br />
+                  Building front and canopy
+                </td>
+                <td valign="top" style="width:33%; padding:0 10px; font-size:13px; line-height:1.5;">
+                  <strong>Repair</strong><br />
+                  Poles, heads, and wiring<br />
+                  Trip breakers and shorts<br />
+                  Storm or impact damage
+                </td>
+                <td valign="top" style="width:33%; padding-left:10px; font-size:13px; line-height:1.5;">
+                  <strong>Maintain</strong><br />
+                  Night patrol programs<br />
+                  Group relamping<br />
+                  Simple reporting by site
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Stats / trust band -->
+        <tr>
+          <td class="content" style="background-color:#f6f6f6;">
+            <table width="100%" role="presentation">
+              <tr>
+                <td valign="top" style="width:50%; padding-right:12px;">
+                  <div class="label">Why property teams call us</div>
+                  <p class="p" style="margin-top:8px; margin-bottom:6px;">
+                    • One vendor for exterior electrical and lighting<br />
+                    • Techs who work at night so you see the real issues<br />
+                    • Clear prices for repair and upgrade paths
+                  </p>
+                </td>
+                <td valign="top" style="width:50%; padding-left:12px;">
+                  <table width="100%" role="presentation">
+                    <tr>
+                      <td style="border-radius:10px; border:1px solid #dddddd; padding:10px 12px;">
+                        <div class="stat-number" style="margin-bottom:2px;">24 / 7</div>
+                        <div class="stat-copy">
+                          Support for urgent outages and safety concerns.
+                        </div>
+                        <div style="height:8px;"></div>
+                        <div class="stat-number" style="margin-bottom:2px;">Chicagoland</div>
+                        <div class="stat-copy">
+                          Local field crews focused on commercial sites across the region.
+                        </div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Main CTA -->
+        <tr>
+          <td class="content" style="background-color:#ffffff;">
+            <div class="h2" style="margin-top:0; margin-bottom:8px;">
+              Ready to walk your exterior lighting with TCL
+            </div>
+            <p class="p" style="margin-top:0; margin-bottom:12px;">
+              Choose one property or a group of sites. We will meet you after dark, document the current lighting,
+              and send options for repair, LED upgrade, or a simple patrol program.
+            </p>
+            <a href="https://tclelectric.com/contact/" class="cta-btn">
+              Book a site visit
+            </a>
+            <p style="font-size:12px; color:#777777; margin-top:8px; margin-bottom:0;">
+              Or call <a href="tel:+16308443274" style="color:#ff8a00; text-decoration:none;">(630) 844 3274</a>
+              to talk with TCL Electrical & Lighting.
+            </p>
+          </td>
+        </tr>
+
+        <!-- Footer outside card -->
+        <tr>
+          <td class="footer">
+            <table width="100%" role="presentation">
+              <tr>
+                <td valign="top" style="padding-bottom:6px;">
+                  TCL Electrical & Lighting<br />
+                  Exterior lighting maintenance, repair, and installation
+                </td>
+              </tr>
+              <tr>
+                <td valign="top" style="padding-bottom:6px;">
+                  Phone
+                  <a href="tel:+16308443274">(630) 844 3274</a><br />
+                  Email
+                  <a href="mailto:info@tclelectric.com">info@tclelectric.com</a><br />
+                  Web
+                  <a href="https://tclelectric.com/">tclelectric.com</a>
+                </td>
+              </tr>
+              <tr>
+                <td style="font-size:10px; color:#777777; padding-top:4px;">
+                  You are receiving this message because you work with commercial properties in the Chicagoland area.
+                  If you do not want these updates, you can
+                  <a href="{{unsubscribe_link}}">unsubscribe here</a>.
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+      </table>
+    </center>
+  </body>
+</html>
